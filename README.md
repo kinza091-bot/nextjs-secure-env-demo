@@ -34,3 +34,21 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Assignment 1.2
+
+### Commands Output
+
+git check-ignore .env.local
+.env.local
+
+git status
+On branch main
+Changes not staged for commit:
+  modified: package-lock.json
+  modified: package.json
+
+.env.local is not shown in git status, which means it is ignored.
+
+### Why .env.local should not be on GitHub
+
+.env.local should not be on GitHub because it contains my secret API key, and anyone can steal and misuse it if it becomes public.
