@@ -52,3 +52,8 @@ Changes not staged for commit:
 ### Why .env.local should not be on GitHub
 
 .env.local should not be on GitHub because it contains my secret API key, and anyone can steal and misuse it if it becomes public.
+## Assignment 1.3
+
+- What the screen showed while waiting: When I sent a message, "Thinking..." appeared and the Send button became grey and disabled. I could not click Send again while waiting.
+
+- What the error screen wrote, and whether a new message went after it: When the route returned status 500, the screen showed "Sorry, something went wrong. Please try again." After the error, the Send button became active again and I could send a new message. After fixing the route, the new message got a correct reply.
